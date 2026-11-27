@@ -25,3 +25,15 @@
 </p>
 
 Production work is on the portfolio: the fleet, alerting, FinOps, and the case studies.
+
+<p align="center">
+  <a href="https://github.com/Jayanth1308/infra-cost">infra-cost</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Jayanth1308/alert-policies">alert-policies</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Jayanth1308/runner-canary">runner-canary</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Jayanth1308/security-findings">security-findings</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Jayanth1308/service-baseline">service-baseline</a>
+</p>
